@@ -1,0 +1,58 @@
+kis.log
+.mvn
+.project
+.classpath
+.settings
+.buildpath
+.pmd
+.checkstyle
+.cursor
+target
+*.swp
+.DS_Store
+log4j2-dev.xml
+*.pid
+logs
+*-local.yml
+*-local.xml
+*-local.sh
+.vagrant
+pom.properties
+/code-coverage.jsh
+http-client.private.env.json
+.java-version
+
+### IntelliJ IDEA ###
+.idea
+.jpb
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Cursor ###
+bin
+
+.gradle
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+## local development configurations
+*-dev.*
+*-local.*
+
+### Local documents
+docker/dev/documents/
